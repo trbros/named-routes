@@ -8,16 +8,16 @@
 	},
 	"dependencies": {
 		"@triooo/named-routes": "file:../..",
-		"@tanstack/react-router": "^1.170.46",
+		"@tanstack/react-router": "^1.172.1",
 		"react": "^19.3.1",
 		"react-dom": "^19.3.1"
 	},
 	"devDependencies": {
-		"@tanstack/router-plugin": "^1.168.48",
-		"@types/react": "^19.3.0",
+		"@tanstack/router-plugin": "^1.170.3",
+		"@types/react": "^19.3.4",
 		"@types/react-dom": "^19.3.0",
-		"@vitejs/plugin-react": "^6.2.1",
-		"typescript": "^7.0.2",
-		"vite": "^8.3.6"
+		"@vitejs/plugin-react": "^6.4.0",
+		"typescript": "^7.1.2",
+		"vite": "^8.4.6"
 	}
 }
