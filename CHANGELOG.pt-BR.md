@@ -1,5 +1,30 @@
 # Histórico de alterações
 
+## 2.2.1 - 2027-01-02
+
+### Mudanças incompatíveis
+
+- O pacote agora exige Node.js `^22.18.0 || >=24.11.0`. Confira a versão do Node.js nas máquinas de desenvolvimento e nos ambientes de CI antes de atualizar.
+
+### Corrigido
+
+- A página de versões agora exibe o histórico completo no celular, mesmo quando a seção é alta demais para acionar a animação de rolagem.
+- A validação da release agora lê o changelog linha por linha para localizar a seção com a versão exata do pacote e a data, sem montar uma expressão regular dinâmica.
+
+### Alterado
+
+- Atualizamos o `@babel/parser` para a versão 8 e passamos a usar o TypeScript 7 na compilação e na verificação de tipos. O analisador de manifestos do MCP continua usando a API do compilador do TypeScript 6.
+- Atualizamos os exemplos dos frameworks e padronizamos o gerenciamento de dependências com pnpm. As regras de substituição agora selecionam `cross-spawn` `^7.1.0` na raiz do repositório e `domutils` `^4.1.2` no exemplo do Astro.
+
+### Testes e ferramentas de release
+
+- A CI agora testa a versão mínima compatível do Node.js, 22.18.0, e inclui o TypeScript 7 na matriz de compatibilidade.
+- O envio de uma tag `named-routes-vX.Y.Z` inicia o fluxo de release. Ele valida a tag e o changelog, executa novamente a CI e os testes de ponta a ponta e aguarda aprovação antes de publicar no npm.
+
+### Documentação
+
+- Atualizamos o guia de contribuição e adicionamos um código de conduta, créditos aos colaboradores, formulários de issues e uma lista de verificação para pull requests.
+
 ## 2.2.0 - 2026-11-26
 
 Esta versão torna a geração de URLs nomeadas mais explícita, melhora os caminhos de deploy conforme o framework e a descoberta de endpoints, amplia a documentação e integra agentes de IA ao pacote principal. Também reforça a execução da CLI e a substituição atômica de arquivos no Windows.
