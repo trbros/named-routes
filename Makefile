@@ -31,7 +31,7 @@ check:
 
 # Todas as pastas com package.json, fora dependências e saídas de build.
 PKG_DIRS := $(sort $(shell find . \( -name node_modules -o -name dist -o -name .next -o -name .astro -o -name .output \) -prune -o -name package.json -exec dirname {} \;))
-NCU_FLAGS ?=
+NCU_FLAGS ?= --reject named-routes-mcp-typescript
 
 # $(call ncu,<opções>) roda o npm-check-updates em cada pasta.
 define ncu

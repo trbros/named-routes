@@ -61,7 +61,7 @@ try {
 	);
 	assert.equal(manifest.publishConfig.access, "public");
 	assert.equal(manifest.publishConfig.registry, "https://registry.npmjs.org/");
-	assert.deepEqual(manifest.dependencies ?? {}, { "@babel/parser": "^7.26.0" });
+	assert.deepEqual(manifest.dependencies ?? {}, { "@babel/parser": "^8.1.9" });
 	// npm's own report of the archive contents instead of the platform tar,
 	// whose listing did not match on Windows. Build output may precede it.
 	const packed = run("npm", [

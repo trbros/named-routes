@@ -32,8 +32,7 @@ export interface FrameworkTable {
 	routes: FrameworkRoute[];
 }
 export type FrameworkLookup =
-	| { table: FrameworkTable }
-	| { unavailable: string; inputs?: string[] };
+	{ table: FrameworkTable } | { unavailable: string; inputs?: string[] };
 
 /** Frameworks with a framework-sourced route table. */
 export const frameworkSources: Partial<Record<FrameworkId, string>> = {
