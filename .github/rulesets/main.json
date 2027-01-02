@@ -1,0 +1,162 @@
+{
+  "name": "main · named-routes",
+  "target": "branch",
+  "enforcement": "active",
+  "bypass_actors": [
+    {
+      "actor_id": 5,
+      "actor_type": "RepositoryRole",
+      "bypass_mode": "always"
+    }
+  ],
+  "conditions": {
+    "ref_name": {
+      "exclude": [],
+      "include": [
+        "~DEFAULT_BRANCH"
+      ]
+    }
+  },
+  "rules": [
+    {
+      "type": "deletion"
+    },
+    {
+      "type": "non_fast_forward"
+    },
+    {
+      "type": "pull_request",
+      "parameters": {
+        "required_approving_review_count": 0,
+        "dismiss_stale_reviews_on_push": true,
+        "required_reviewers": [],
+        "require_code_owner_review": false,
+        "dismissal_restriction": {
+          "enabled": false,
+          "allowed_actors": []
+        },
+        "require_last_push_approval": false,
+        "required_review_thread_resolution": true,
+        "require_extra_approval_for_unattributed_changes": true,
+        "allowed_merge_methods": [
+          "squash",
+          "merge",
+          "rebase"
+        ]
+      }
+    },
+    {
+      "type": "required_status_checks",
+      "parameters": {
+        "strict_required_status_checks_policy": true,
+        "do_not_enforce_on_create": false,
+        "required_status_checks": [
+          {
+            "context": "Package · ubuntu-latest · Node 22.12.0",
+            "integration_id": 15368
+          },
+          {
+            "context": "Package · ubuntu-latest · Node 22",
+            "integration_id": 15368
+          },
+          {
+            "context": "Package · ubuntu-latest · Node 24",
+            "integration_id": 15368
+          },
+          {
+            "context": "Package · ubuntu-latest · Node 26",
+            "integration_id": 15368
+          },
+          {
+            "context": "Package · windows-latest · Node 24",
+            "integration_id": 15368
+          },
+          {
+            "context": "Package · macos-latest · Node 24",
+            "integration_id": 15368
+          },
+          {
+            "context": "Type contracts · TypeScript 5.4",
+            "integration_id": 15368
+          },
+          {
+            "context": "Type contracts · TypeScript 5.9",
+            "integration_id": 15368
+          },
+          {
+            "context": "Type contracts · TypeScript 6",
+            "integration_id": 15368
+          },
+          {
+            "context": "Type contracts · TypeScript 7",
+            "integration_id": 15368
+          },
+          {
+            "context": "Languages and documentation",
+            "integration_id": 15368
+          },
+          {
+            "context": "Real Next.js and Vite",
+            "integration_id": 15368
+          },
+          {
+            "context": "Documentation website",
+            "integration_id": 15368
+          },
+          {
+            "context": "app-router · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "pages-router · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "nuxt · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "vue · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "sveltekit · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "astro · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "react-router · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "tanstack-router · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "react · ubuntu-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "app-router · windows-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "vue · windows-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "app-router · macos-latest",
+            "integration_id": 15368
+          },
+          {
+            "context": "vue · macos-latest",
+            "integration_id": 15368
+          }
+        ]
+      }
+    }
+  ]
+}
