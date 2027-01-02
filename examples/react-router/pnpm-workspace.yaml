@@ -1,2 +1,5 @@
 minimumReleaseAgeExclude:
   - vite@8.3.6
+
+overrides:
+  "@react-router/fs-routes>minimatch": "^10.2.5"
