@@ -26,7 +26,7 @@
 	"author": "triooo",
 	"type": "module",
 	"engines": {
-		"node": ">=22.12"
+		"node": "^22.18.0 || >=24.11.0"
 	},
 	"sideEffects": false,
 	"main": "./dist/index.js",
@@ -101,17 +101,17 @@
 		"ci:local": "python scripts/ci-local.py",
 		"ci:types": "python scripts/ci-local.py --only types",
 		"ci:website": "python scripts/ci-local.py --only website",
-		"test": "npm run build && node --test tests/*.test.mjs",
+		"test": "pnpm run build && node --test tests/*.test.mjs",
 		"test:types": "tsc --project tests/tsconfig.json && tsc --project tests/tsconfig.runtime.json && tsc --project tests/tsconfig.schemas.json && node tests/docs-samples.mjs",
-		"check": "npm run lint && npm test && npm run test:types",
+		"check": "pnpm run lint && pnpm test && pnpm run test:types",
 		"test:next": "node tests/next-smoke.mjs && node tests/next-typed-routes.mjs",
 		"build": "node scripts/clean.mjs && tsc -p tsconfig.json && node scripts/ensure-cli.mjs",
-		"prepack": "npm run build && node mcp/scripts/verify-pack.mjs",
-		"prepare": "npm run build",
-		"website": "npm run dev --prefix website",
-		"prepublishOnly": "npm test && npm run test:types && npm run test:package",
-		"test:package": "npm run test:mcp && node tests/pack-smoke.mjs",
-		"release:check": "npm run check && npm run test:next && npm run test:vite && npm run test:package && npm run lockfiles:fix && npm run test:e2e",
+		"prepack": "pnpm run build && node mcp/scripts/verify-pack.mjs",
+		"prepare": "pnpm run build",
+		"website": "pnpm run dev --prefix website",
+		"prepublishOnly": "pnpm test && pnpm run test:types && pnpm run test:package",
+		"test:package": "pnpm run test:mcp && node tests/pack-smoke.mjs",
+		"release:check": "pnpm run check && pnpm run test:next && pnpm run test:vite && pnpm run test:package && pnpm run lockfiles:fix && pnpm run test:e2e",
 		"typecheck": "tsc -p tsconfig.json --noEmit",
 		"test:vite": "node tests/vite-smoke.mjs",
 		"docs": "python scripts/sync-docs.py && python scripts/sync-changelog.py",
@@ -134,12 +134,12 @@
 	"devDependencies": {
 		"@arethetypeswrong/cli": "0.18.6",
 		"@biomejs/biome": "2.6.12",
+		"@modelcontextprotocol/client": "^2.6.0",
 		"@types/node": "^26.6.12",
 		"playwright": "1.66.1",
 		"publint": "0.3.25",
 		"typescript": "^7.1.2",
-		"valibot": "^1.6.0",
-		"@modelcontextprotocol/client": "^2.6.0"
+		"valibot": "^1.6.0"
 	},
 	"publishConfig": {
 		"access": "public",
@@ -151,7 +151,7 @@
 	},
 	"optionalDependencies": {
 		"@modelcontextprotocol/server": "^2.6.0",
-		"named-routes-mcp-typescript": "npm:typescript@^7.1.2",
+		"named-routes-mcp-typescript": "npm:@typescript/typescript6@^6.0.2",
 		"zod": "^4.6.7"
 	}
 }
