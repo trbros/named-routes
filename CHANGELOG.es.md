@@ -1,5 +1,30 @@
 # Historial de cambios
 
+## 2.2.1 - 2027-01-02
+
+### Cambios incompatibles
+
+- El paquete ahora requiere Node.js `^22.18.0 || >=24.11.0`. Comprueba la versión de Node.js en los equipos de desarrollo y en los entornos de CI antes de actualizar.
+
+### Corregido
+
+- La página de versiones ahora muestra el historial completo en dispositivos móviles, incluso cuando la sección es demasiado alta para activar la animación de desplazamiento.
+- La validación de la versión ahora lee el historial línea por línea para localizar la sección con la versión exacta del paquete y su fecha, sin construir una expresión regular dinámica.
+
+### Modificado
+
+- Actualizamos `@babel/parser` a la versión 8 y adoptamos TypeScript 7 para la compilación y la comprobación de tipos. El analizador de manifiestos de MCP sigue usando la API del compilador de TypeScript 6.
+- Actualizamos los ejemplos de los frameworks y unificamos la gestión de dependencias con pnpm. Las reglas de sustitución ahora seleccionan `cross-spawn` `^7.1.0` en la raíz del repositorio y `domutils` `^4.1.2` en el ejemplo de Astro.
+
+### Pruebas y herramientas de publicación
+
+- La CI ahora prueba la versión mínima compatible de Node.js, 22.18.0, e incluye TypeScript 7 en la matriz de compatibilidad.
+- Al enviar una etiqueta `named-routes-vX.Y.Z` se inicia el flujo de publicación. Este valida la etiqueta y el historial, vuelve a ejecutar la CI y las pruebas de extremo a extremo y espera la aprobación antes de publicar en npm.
+
+### Documentación
+
+- Actualizamos la guía de contribución y añadimos un código de conducta, créditos para los colaboradores, formularios de incidencias y una lista de comprobación para las solicitudes de incorporación de cambios.
+
 ## 2.2.0 - 2026-11-26
 
 Esta versión hace más explícita la generación de URL con nombre, mejora las rutas de despliegue según el framework y el descubrimiento de endpoints, amplía la documentación e integra agentes de IA en el paquete principal. También refuerza la ejecución de la CLI y el reemplazo atómico de archivos en Windows.

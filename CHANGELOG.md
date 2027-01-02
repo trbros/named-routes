@@ -1,5 +1,30 @@
 # Changelog
 
+## 2.2.1 - 2027-01-02
+
+### Breaking
+
+- The package now requires Node.js `^22.18.0 || >=24.11.0`. Check the Node.js version on developer machines and CI runners before upgrading.
+
+### Fixed
+
+- The releases page now shows the full changelog on mobile, even when the section is too tall to trigger the scroll animation.
+- Release validation now reads the dated section for the exact package version line by line, avoiding a dynamically constructed regular expression.
+
+### Changed
+
+- Updated `@babel/parser` to version 8 and switched builds and type checks to TypeScript 7. The MCP manifest parser still uses the TypeScript 6 compiler API.
+- Updated framework examples and standardized dependency management on pnpm. Dependency overrides now select `cross-spawn` `^7.1.0` at the repository root and `domutils` `^4.1.2` in the Astro example.
+
+### Tests and release tooling
+
+- CI now tests the minimum supported Node.js version, 22.18.0, and includes TypeScript 7 in the compatibility matrix.
+- Pushing a `named-routes-vX.Y.Z` tag starts the release workflow. It validates the tag and changelog, reruns CI and end-to-end tests, and waits for approval before publishing to npm.
+
+### Documentation
+
+- Updated the contribution guide and added a code of conduct, contributor credits, issue forms and a pull request checklist.
+
 ## 2.2.0 - 2026-11-26
 
 This release makes named URL generation more explicit, improves framework-aware deployment paths and endpoint discovery, expands the documentation, and brings AI-agent integration into the main package. It also hardens CLI execution and atomic file replacement on Windows.

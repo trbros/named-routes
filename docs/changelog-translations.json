@@ -1,4 +1,44 @@
 {
+	"The package now requires Node.js `^22.18.0 || >=24.11.0`. Check the Node.js version on developer machines and CI runners before upgrading.": {
+		"pt": "O pacote agora exige Node.js `^22.18.0 || >=24.11.0`. Confira a versão do Node.js nas máquinas de desenvolvimento e nos ambientes de CI antes de atualizar.",
+		"es": "El paquete ahora requiere Node.js `^22.18.0 || >=24.11.0`. Comprueba la versión de Node.js en los equipos de desarrollo y en los entornos de CI antes de actualizar.",
+		"ja": "Node.js の動作要件が `^22.18.0 || >=24.11.0` に変わりました。更新前に開発環境と CI で Node.js のバージョンを確認してください。"
+	},
+	"The releases page now shows the full changelog on mobile, even when the section is too tall to trigger the scroll animation.": {
+		"pt": "A página de versões agora exibe o histórico completo no celular, mesmo quando a seção é alta demais para acionar a animação de rolagem.",
+		"es": "La página de versiones ahora muestra el historial completo en dispositivos móviles, incluso cuando la sección es demasiado alta para activar la animación de desplazamiento.",
+		"ja": "モバイル端末のリリースページで、変更履歴が長すぎてスクロールアニメーションが始まらない場合でも、履歴全体が表示されるようになりました。"
+	},
+	"Release validation now reads the dated section for the exact package version line by line, avoiding a dynamically constructed regular expression.": {
+		"pt": "A validação da release agora lê o changelog linha por linha para localizar a seção com a versão exata do pacote e a data, sem montar uma expressão regular dinâmica.",
+		"es": "La validación de la versión ahora lee el historial línea por línea para localizar la sección con la versión exacta del paquete y su fecha, sin construir una expresión regular dinámica.",
+		"ja": "リリースの検証では、正規表現を動的に組み立てずに変更履歴を一行ずつ読み、パッケージのバージョンと完全に一致する日付付きのセクションを探すようになりました。"
+	},
+	"Updated `@babel/parser` to version 8 and switched builds and type checks to TypeScript 7. The MCP manifest parser still uses the TypeScript 6 compiler API.": {
+		"pt": "Atualizamos o `@babel/parser` para a versão 8 e passamos a usar o TypeScript 7 na compilação e na verificação de tipos. O analisador de manifestos do MCP continua usando a API do compilador do TypeScript 6.",
+		"es": "Actualizamos `@babel/parser` a la versión 8 y adoptamos TypeScript 7 para la compilación y la comprobación de tipos. El analizador de manifiestos de MCP sigue usando la API del compilador de TypeScript 6.",
+		"ja": "`@babel/parser` をバージョン 8 に更新し、ビルドと型チェックに TypeScript 7 を採用しました。MCP のマニフェスト解析には引き続き TypeScript 6 のコンパイラー API を使用します。"
+	},
+	"Updated framework examples and standardized dependency management on pnpm. Dependency overrides now select `cross-spawn` `^7.1.0` at the repository root and `domutils` `^4.1.2` in the Astro example.": {
+		"pt": "Atualizamos os exemplos dos frameworks e padronizamos o gerenciamento de dependências com pnpm. As regras de substituição agora selecionam `cross-spawn` `^7.1.0` na raiz do repositório e `domutils` `^4.1.2` no exemplo do Astro.",
+		"es": "Actualizamos los ejemplos de los frameworks y unificamos la gestión de dependencias con pnpm. Las reglas de sustitución ahora seleccionan `cross-spawn` `^7.1.0` en la raíz del repositorio y `domutils` `^4.1.2` en el ejemplo de Astro.",
+		"ja": "各フレームワークのサンプルを更新し、依存関係の管理を pnpm に統一しました。リポジトリのルートでは `cross-spawn` に `^7.1.0`、Astro のサンプルでは `domutils` に `^4.1.2` を適用する上書き設定を追加しました。"
+	},
+	"CI now tests the minimum supported Node.js version, 22.18.0, and includes TypeScript 7 in the compatibility matrix.": {
+		"pt": "A CI agora testa a versão mínima compatível do Node.js, 22.18.0, e inclui o TypeScript 7 na matriz de compatibilidade.",
+		"es": "La CI ahora prueba la versión mínima compatible de Node.js, 22.18.0, e incluye TypeScript 7 en la matriz de compatibilidad.",
+		"ja": "CI でサポート対象の最小バージョンである Node.js 22.18.0 をテストし、互換性テストの対象に TypeScript 7 を追加しました。"
+	},
+	"Pushing a `named-routes-vX.Y.Z` tag starts the release workflow. It validates the tag and changelog, reruns CI and end-to-end tests, and waits for approval before publishing to npm.": {
+		"pt": "O envio de uma tag `named-routes-vX.Y.Z` inicia o fluxo de release. Ele valida a tag e o changelog, executa novamente a CI e os testes de ponta a ponta e aguarda aprovação antes de publicar no npm.",
+		"es": "Al enviar una etiqueta `named-routes-vX.Y.Z` se inicia el flujo de publicación. Este valida la etiqueta y el historial, vuelve a ejecutar la CI y las pruebas de extremo a extremo y espera la aprobación antes de publicar en npm.",
+		"ja": "`named-routes-vX.Y.Z` タグをプッシュすると、リリースワークフローが始まります。タグと変更履歴を検証し、CI と E2E テストを再実行した後、承認を待ってから npm に公開します。"
+	},
+	"Updated the contribution guide and added a code of conduct, contributor credits, issue forms and a pull request checklist.": {
+		"pt": "Atualizamos o guia de contribuição e adicionamos um código de conduta, créditos aos colaboradores, formulários de issues e uma lista de verificação para pull requests.",
+		"es": "Actualizamos la guía de contribución y añadimos un código de conducta, créditos para los colaboradores, formularios de incidencias y una lista de comprobación para las solicitudes de incorporación de cambios.",
+		"ja": "コントリビューションガイドを更新し、行動規範、貢献者一覧、Issue フォーム、プルリクエスト用チェックリストを追加しました。"
+	},
 	"This release makes named URL generation more explicit, improves framework-aware deployment paths and endpoint discovery, expands the documentation, and brings AI-agent integration into the main package. It also hardens CLI execution and atomic file replacement on Windows.": {
 		"pt": "Esta versão torna a geração de URLs nomeadas mais explícita, melhora os caminhos de deploy conforme o framework e a descoberta de endpoints, amplia a documentação e integra agentes de IA ao pacote principal. Também reforça a execução da CLI e a substituição atômica de arquivos no Windows.",
 		"es": "Esta versión hace más explícita la generación de URL con nombre, mejora las rutas de despliegue según el framework y el descubrimiento de endpoints, amplía la documentación e integra agentes de IA en el paquete principal. También refuerza la ejecución de la CLI y el reemplazo atómico de archivos en Windows.",
@@ -33,56 +73,6 @@
 		"pt": "Seis ferramentas MCP: `get_agent_contract`, `search_docs`, `get_topic`, `get_framework_guide`, `list_routes` e `get_route`. Agentes podem consultar a documentação versionada e inspecionar um manifesto já gerado sem executar código da aplicação ou modificar arquivos.",
 		"es": "Seis herramientas MCP: `get_agent_contract`, `search_docs`, `get_topic`, `get_framework_guide`, `list_routes` y `get_route`. Los agentes consultan documentación versionada e inspeccionan un manifiesto generado existente sin ejecutar código de la aplicación ni modificar archivos.",
 		"ja": "6 つの MCP ツール：`get_agent_contract`、`search_docs`、`get_topic`、`get_framework_guide`、`list_routes`、`get_route`。アプリコードの実行やファイル変更なしで、バージョン付きドキュメントと既存の生成済みルートマニフェストを参照できます。"
-	},
-	"Added opt-in public asset discovery, strict generated asset path types, asset.has(), asset.paths() and asset.info().": {
-		"pt": "Descoberta opcional de assets públicos, tipos estritos de caminhos gerados, asset.has(), asset.paths() e asset.info().",
-		"es": "Descubrimiento opcional de assets públicos, tipos estrictos de rutas generadas, asset.has(), asset.paths() y asset.info().",
-		"ja": "オプトインの公開アセット検出、厳密な生成アセットパス型、asset.has()、asset.paths()、asset.info() を追加しました。"
-	},
-	"Added asset content hashing and cache-busting URLs with asset(path, { version: true }); watched asset changes regenerate manifests.": {
-		"pt": "Hash de conteúdo de assets e URLs para invalidação de cache com asset(path, { version: true }); alterações observadas de assets regeneram os manifestos.",
-		"es": "Hash de contenido de assets y URL de invalidación de caché con asset(path, { version: true }); los cambios observados regeneran manifiestos.",
-		"ja": "アセット内容のハッシュ化と asset(path, { version: true }) によるキャッシュ無効化 URL を追加しました。監視対象の変更でマニフェストを再生成します。"
-	},
-	"Added route.withQuery() for query patches, repeated values and optional named schema validation.": {
-		"pt": "route.withQuery() para alterações de query, valores repetidos e validação opcional por schema nomeado.",
-		"es": "route.withQuery() para cambios de query, valores repetidos y validación opcional por schema nombrado.",
-		"ja": "クエリの変更、複数値、オプションの名前付きスキーマ検証向けに route.withQuery() を追加しました。"
-	},
-	"Added route.canonical(), route.alternates() and isolated route.withDefaults() contexts for SEO, SSR and multi-tenant URLs.": {
-		"pt": "route.canonical(), route.alternates() e contextos isolados route.withDefaults() para SEO, SSR e URLs multi-tenant.",
-		"es": "route.canonical(), route.alternates() y contextos aislados route.withDefaults() para SEO, SSR y URL multi-tenant.",
-		"ja": "SEO、SSR、マルチテナント URL 向けに route.canonical()、route.alternates()、分離された route.withDefaults() コンテキストを追加しました。"
-	},
-	"Added read-only CLI audit with route and asset diagnostics, JSON output and strict CI mode.": {
-		"pt": "Comando CLI audit somente leitura com diagnóstico de rotas e assets, saída JSON e modo estrito para CI.",
-		"es": "CLI audit de solo lectura con diagnóstico de rutas y assets, salida JSON y modo estricto para CI.",
-		"ja": "ルートとアセットの診断、JSON 出力、CI 用 strict モードを備えた読み取り専用 CLI audit を追加しました。"
-	},
-	"Added `asset()` / `route.asset()` and independent `defaults.assetBase` for public paths and CDN URLs; exported asset types and customizable generated asset exports. Added public-file browser checks in all nine example apps, regression tests for route/localize/match/parseQuery, and multilingual asset guides.": {
-		"pt": "`asset()` / `route.asset()` e `defaults.assetBase` independente para caminhos públicos e CDN; tipos de assets exportados e exports gerados personalizáveis. Verificações de arquivos públicos no navegador nos nove exemplos, regressões para route/localize/match/parseQuery e guias multilíngues de assets.",
-		"es": "`asset()` / `route.asset()` y `defaults.assetBase` independiente para rutas públicas y CDN; tipos de assets exportados y exports generados personalizables. Comprobaciones de archivos públicos en navegador en nueve ejemplos, regresiones route/localize/match/parseQuery y guías multilingües de assets.",
-		"ja": "公開パス・CDN URL 用の `asset()` / `route.asset()` と独立した `defaults.assetBase`、アセット型のエクスポートと生成エクスポート名のカスタマイズを追加しました。9 サンプルすべての公開ファイルのブラウザー検証、route/localize/match/parseQuery の回帰テスト、多言語アセットガイドを追加しました。"
-	},
-	"`@triooo/named-routes/astro`: native integration inheriting the final Astro `base` independently of the Vite asset base.": {
-		"pt": "`@triooo/named-routes/astro`: integração nativa que herda o `base` final do Astro independentemente da base de assets do Vite.",
-		"es": "`@triooo/named-routes/astro`: integración nativa que hereda el `base` final de Astro independientemente de la base de assets Vite.",
-		"ja": "`@triooo/named-routes/astro`：Vite のアセットベースとは独立して Astro の最終 `base` を継承するネイティブ連携。"
-	},
-	"`namedRoutes({ routerBase })` accepts a router prefix or getter for SvelteKit, Vue Router, React Router/Remix and TanStack Router; `inheritViteBase` opts in when Vite's base is also the navigation base.": {
-		"pt": "`namedRoutes({ routerBase })` aceita um prefixo ou getter para SvelteKit, Vue Router, React Router/Remix e TanStack Router; `inheritViteBase` permite usar a base do Vite quando também for a de navegação.",
-		"es": "`namedRoutes({ routerBase })` acepta prefijo o getter para SvelteKit, Vue Router, React Router/Remix y TanStack Router; `inheritViteBase` permite usar la base Vite si también es la de navegación.",
-		"ja": "`namedRoutes({ routerBase })` は SvelteKit、Vue Router、React Router/Remix、TanStack Router のルータープレフィックスまたは getter を受け取ります。Vite のベースがナビゲーションベースでもある場合は `inheritViteBase` で有効化します。"
-	},
-	"`route.localize(url, locale?, options?)` resolves translated aliases across configured languages, even without a locale prefix, preserves decoded route parameters and the original query/fragment, supports custom locale prefixes, base paths and configured domains, and returns `null` for ambiguous or unlocalized routes. Existing `route.match()` semantics remain unchanged.": {
-		"pt": "`route.localize(url, locale?, options?)` resolve aliases traduzidos entre idiomas mesmo sem prefixo de locale, preserva parâmetros decodificados e query/fragmento originais, suporta prefixos personalizados, bases e domínios configurados e retorna `null` para rotas ambíguas ou não localizadas. `route.match()` mantém a semântica anterior.",
-		"es": "`route.localize(url, locale?, options?)` resuelve alias traducidos entre idiomas incluso sin prefijo de locale, conserva parámetros decodificados y query/fragmento originales, admite prefijos personalizados, bases y dominios configurados, y devuelve `null` para rutas ambiguas o no localizadas. `route.match()` conserva su semántica.",
-		"ja": "`route.localize(url, locale?, options?)` はロケールプレフィックスがなくても設定言語の翻訳済み別名を解決し、デコード済みパラメーターと元のクエリ・フラグメントを保持します。カスタムプレフィックス、ベースパス、設定ドメインに対応し、曖昧または非ローカライズルートは `null` を返します。既存の `route.match()` の意味は不変です。"
-	},
-	"`--base-path` for standalone generation, watch, check, list and doctor; framework integrations cache their last successful effective public base under `.named-routes/` so CLI regeneration does not discard it.": {
-		"pt": "`--base-path` para geração independente, watch, check, list e doctor; integrações armazenam a última base pública efetiva bem-sucedida em `.named-routes/` para que a regeneração pela CLI não a descarte.",
-		"es": "`--base-path` para generación independiente, watch, check, list y doctor; integraciones guardan la última base pública efectiva correcta en `.named-routes/` para que la CLI no la descarte al regenerar.",
-		"ja": "単独の generate、watch、check、list、doctor に `--base-path` を追加しました。フレームワーク連携は最後に成功した有効な公開ベースを `.named-routes/` にキャッシュし、CLI 再生成で失われないようにします。"
 	},
 	"Generated helpers now include a configured navigation base automatically for Astro, SvelteKit and generator-based manual manifests. Next.js, Nuxt, Vue Router, React Router and TanStack Router retain internal paths by default for navigation handled by their native routers.": {
 		"pt": "Helpers gerados passam a incluir automaticamente a base de navegação configurada em Astro, SvelteKit e manifestos manuais gerados. Next.js, Nuxt, Vue Router, React Router e TanStack Router mantêm caminhos internos por padrão para a navegação realizada pelos roteadores nativos.",
@@ -124,41 +114,6 @@
 		"es": "Reintentos ante errores transitorios `EPERM`, `EACCES` y `EBUSY` al reemplazar atómicamente manifiestos y snapshots de frameworks. El backoff progresivo acotado preserva el último archivo válido y propaga fallos persistentes o no transitorios. Aborda el fallo de Windows observado al eliminar rutas en vivo en TanStack Router.",
 		"ja": "ルートマニフェストとフレームワークスナップショットのアトミック置換時に一時的な `EPERM`、`EACCES`、`EBUSY` を再試行します。上限付きの段階的バックオフで直前の有効なファイルを保持し、永続的・非一時的エラーは伝播します。Windows の TanStack Router で開発中にルートを削除した際の障害に対応します。"
 	},
-	"Nuxt now inherits `app.baseURL`; Next.js keeps the existing automatic `basePath` behavior and synchronizes the CLI snapshot when the base changes or is removed.": {
-		"pt": "Nuxt herda `app.baseURL`; Next.js mantém a inclusão automática de `basePath` existente e sincroniza o snapshot da CLI quando a base muda ou é removida.",
-		"es": "Nuxt hereda `app.baseURL`; Next.js mantiene el comportamiento automático de `basePath` y sincroniza el snapshot CLI cuando la base cambia o se elimina.",
-		"ja": "Nuxt は `app.baseURL` を継承するようになりました。Next.js は従来の自動 `basePath` 動作を維持し、ベースの変更・削除時に CLI スナップショットを同期します。"
-	},
-	"Vite ignores atomic generated-module and base snapshot writes, avoiding redundant watcher runs. Canonical route names remain independent of deployment prefixes; framework links do not get a double prefix.": {
-		"pt": "Vite ignora escritas atômicas do módulo e snapshots de base, evitando execuções redundantes do watcher. Nomes canônicos independem dos prefixos de deploy; links dos frameworks não recebem prefixo duplicado.",
-		"es": "Vite ignora escrituras atómicas del módulo y snapshots de base, evitando ejecuciones redundantes del watcher. Los nombres canónicos no dependen del prefijo de despliegue; los enlaces no reciben doble prefijo.",
-		"ja": "Vite は生成モジュールとベーススナップショットのアトミック書き込みを無視し、不要な監視処理を防ぎます。canonical ルート名はデプロイプレフィックスから独立し、リンクに二重プレフィックスを付けません。"
-	},
-	"Prevent concurrent route tree reads during TanStack Router generation by waiting for framework artifact updates.": {
-		"pt": "Prevenção de leituras simultâneas da árvore de rotas durante a geração do TanStack Router, aguardando a atualização dos artefatos do framework.",
-		"es": "Evita lecturas simultáneas del árbol de rutas durante la generación TanStack Router esperando actualizaciones del artefacto del framework.",
-		"ja": "フレームワーク生成物の更新を待つことで TanStack Router の生成中にルートツリーを同時読み取りするのを防ぎます。"
-	},
-	"Ignore TanStack temporary generator files in the Vite watcher, reducing unnecessary regenerations and filesystem contention on Windows.": {
-		"pt": "O watcher do Vite ignora arquivos temporários do gerador TanStack, reduzindo regenerações desnecessárias e contenção de filesystem no Windows.",
-		"es": "El watcher Vite ignora archivos temporales del generador TanStack, reduciendo regeneraciones y contención del sistema de archivos en Windows.",
-		"ja": "Vite ウォッチャーは TanStack の一時生成ファイルを無視し、不要な再生成と Windows のファイルシステム競合を減らします。"
-	},
-	"Fixed TypeScript control-flow narrowing when validating route defaults, asset manifests, i18n configuration and query schema extensions.": {
-		"pt": "Correção do narrowing por fluxo de controle TypeScript ao validar defaults de rotas, manifestos de assets, configuração i18n e extensões de schemas de query.",
-		"es": "Corrección del narrowing por flujo de control TypeScript al validar defaults de rutas, manifiestos de assets, configuración i18n y extensiones de schemas de query.",
-		"ja": "ルート既定値、アセットマニフェスト、i18n 設定、クエリスキーマ拡張の検証時の TypeScript 制御フロー型絞り込みを修正しました。"
-	},
-	"Preserved strongly typed options in canonical(), alternates(), withQuery() and withDefaults() without removing runtime validation.": {
-		"pt": "Opções fortemente tipadas preservadas em canonical(), alternates(), withQuery() e withDefaults(), sem remover validação em runtime.",
-		"es": "Opciones fuertemente tipadas conservadas en canonical(), alternates(), withQuery() y withDefaults() sin quitar validación en runtime.",
-		"ja": "canonical()、alternates()、withQuery()、withDefaults() の強い型付けをランタイム検証を削除せずに維持します。"
-	},
-	"Fixed Biome suppression placement in URL query validation.": {
-		"pt": "Correção da posição da supressão Biome na validação de query de URL.",
-		"es": "Corrección de ubicación de supresión Biome en validación de query URL.",
-		"ja": "URL クエリ検証の Biome 抑制コメントの位置を修正しました。"
-	},
 	"Reorganize the documentation into individually navigable topics, dedicated framework guides, focused API references, configuration options, CLI commands and practical recipes. Preserve existing topic IDs and legacy Markdown anchors.": {
 		"pt": "Documentação reorganizada em tópicos navegáveis individualmente, guias por framework, referências de API específicas, opções de configuração, comandos CLI e receitas práticas. Os IDs e âncoras Markdown anteriores são preservados.",
 		"es": "Documentación reorganizada en temas navegables, guías por framework, referencias API específicas, configuración, comandos CLI y recetas prácticas. Conserva los ID de temas y anclas Markdown anteriores.",
@@ -183,16 +138,6 @@
 		"pt": "Catálogo MCP, referências para agentes de IA, documentação do site e READMEs sincronizados a partir da fonte compartilhada.",
 		"es": "Catálogo MCP, referencias para agentes, documentación web y README sincronizados desde la fuente de documentación compartida.",
 		"ja": "共有ドキュメントソースから MCP カタログ、AI エージェント向けリファレンス、サイトドキュメント、README を同期します。"
-	},
-	"Split route helper and public asset documentation into dedicated multilingual pages, with focused examples for each existing API and independent CDN configuration.": {
-		"pt": "Documentação de helpers de rotas e assets públicos dividida em páginas multilíngues específicas, com exemplos focados em cada API existente e configuração independente de CDN.",
-		"es": "Documentación de helpers de rutas y assets públicos dividida en páginas multilingües específicas, con ejemplos por API y configuración CDN independiente.",
-		"ja": "ルートヘルパーと公開アセットのドキュメントを個別の多言語ページに分割し、既存 API ごとの例と独立した CDN 設定を提供します。"
-	},
-	"Updated multilingual framework guides and website code samples for native Astro integration, deployment base paths, CLI overrides and localized URLs.": {
-		"pt": "Guias de frameworks e exemplos do site atualizados para integração nativa Astro, bases de deploy, overrides CLI e URLs localizadas.",
-		"es": "Guías por framework y ejemplos web actualizados para integración nativa Astro, bases de despliegue, overrides CLI y URL localizadas.",
-		"ja": "フレームワークガイドとサイトのコード例を、Astro ネイティブ連携、デプロイベース、CLI 上書き、ローカライズ URL に対応させました。"
 	},
 	"Add fully localized changelogs in English, Portuguese, Spanish and Japanese, including a language-aware releases page and documentation version selector.": {
 		"pt": "Adiciona changelogs totalmente localizados em inglês, português, espanhol e japonês, incluindo a página de releases e o seletor de versões da documentação no idioma ativo.",
@@ -234,51 +179,6 @@
 		"es": "Comprobación de ejemplos de documentación y validación SEO de URL del sitemap, metadatos canónicos, alternates por idioma y rutas de despliegue.",
 		"ja": "ドキュメントのコード例検証と、サイトマップ URL、canonical メタデータ、言語別 alternates、デプロイパスの SEO 検証を追加します。"
 	},
-	"Added multilingual advanced helper documentation, a real-runtime URL helpers playground, unit/type/generator tests and production asset-version E2E checks.": {
-		"pt": "Documentação multilíngue de helpers avançados, playground de URLs com runtime real, testes unitários/de tipos/do gerador e verificações E2E de versionamento de assets em produção.",
-		"es": "Documentación multilingüe de helpers avanzados, playground URL con runtime real, pruebas unitarias/de tipos/del generador y comprobaciones E2E de versiones de assets en producción.",
-		"ja": "高度なヘルパーの多言語ドキュメント、実ランタイムの URL プレイグラウンド、単体・型・ジェネレーターテスト、実運用ビルドのアセットバージョン E2E 検証を追加しました。"
-	},
-	"Builds validate the CLI shebang and executable mode; package smoke tests now exercise npm executable resolution with and without a local installation. Standalone CLI documentation uses `npx @triooo/named-routes` to avoid the unrelated unscoped package.": {
-		"pt": "Builds validam shebang e permissão executável da CLI; testes do pacote exercitam a resolução npm com e sem instalação local. A documentação usa `npx @triooo/named-routes` para evitar o pacote sem escopo não relacionado.",
-		"es": "Builds validan shebang y permisos ejecutables CLI; pruebas del paquete ejercitan resolución npm con y sin instalación local. La documentación usa `npx @triooo/named-routes` para evitar el paquete sin ámbito no relacionado.",
-		"ja": "ビルドで CLI の shebang と実行権限を確認し、パッケージスモークテストでローカルインストールの有無両方の npm 実行ファイル解決を検証します。CLI ドキュメントでは無関係な非スコープパッケージを避けるため `npx @triooo/named-routes` を使用します。"
-	},
-	"Regression tests cover framework integration hooks, base overrides and translated path resolution, including ambiguity, query/fragment preservation and dynamic segments.": {
-		"pt": "Testes de regressão cobrem hooks dos frameworks, overrides de base e resolução de caminhos traduzidos, incluindo ambiguidade, preservação de query/fragmento e segmentos dinâmicos.",
-		"es": "Regresiones cubren hooks de integración, overrides de base y resolución de rutas traducidas, con ambigüedad, preservación de query/fragmento y segmentos dinámicos.",
-		"ja": "フレームワーク連携フック、ベースの上書き、翻訳パスの解決（曖昧性、クエリ・フラグメント保持、動的セグメントを含む）の回帰テストを追加しました。"
-	},
-	"Improved static asset E2E verification across all supported frameworks, including image decoding, intrinsic dimensions, HTTP status, MIME type and SVG content.": {
-		"pt": "Verificação E2E de assets estáticos aprimorada em todos os frameworks suportados, incluindo decodificação de imagem, dimensões intrínsecas, status HTTP, tipo MIME e conteúdo SVG.",
-		"es": "Mejor comprobación E2E de assets estáticos en todos los frameworks compatibles: decodificación, dimensiones intrínsecas, estado HTTP, tipo MIME y contenido SVG.",
-		"ja": "全対応フレームワークの静的アセット E2E 検証を改善しました。画像デコード、固有寸法、HTTP ステータス、MIME タイプ、SVG 内容を確認します。"
-	},
-	"Fixed static file response handling in the E2E test server with explicit Content-Length headers, HEAD request support and improved streaming error handling.": {
-		"pt": "Correção das respostas de arquivos estáticos no servidor de testes E2E com cabeçalhos Content-Length explícitos, suporte a HEAD e melhor tratamento de erros de streaming.",
-		"es": "Corrección de respuestas estáticas en servidor E2E con encabezados Content-Length explícitos, soporte HEAD y mejor tratamiento de errores de streaming.",
-		"ja": "E2E テストサーバーの静的ファイル応答を修正しました。明示的な Content-Length ヘッダー、HEAD リクエスト対応、ストリーミングエラー処理の改善を含みます。"
-	},
-	"Fixed TypeScript compiler resolution in asset manifest tests using the package manifest instead of a restricted package subpath.": {
-		"pt": "Correção da resolução do compilador TypeScript nos testes de manifestos de assets, usando o manifesto do pacote em vez de um subpath restrito.",
-		"es": "Corrección de resolución del compilador TypeScript en pruebas de manifiestos de assets mediante manifiesto del paquete en vez de subruta restringida.",
-		"ja": "アセットマニフェストテストで制限付きパッケージサブパスではなくパッケージマニフェストを使い、TypeScript コンパイラーの解決を修正しました。"
-	},
-	"Improved generated TypeScript and JavaScript asset typecheck diagnostics.": {
-		"pt": "Melhoria dos diagnósticos de typecheck de assets gerados em TypeScript e JavaScript.",
-		"es": "Mejores diagnósticos de typecheck de assets generados TypeScript y JavaScript.",
-		"ja": "生成 TypeScript・JavaScript アセットの型チェック診断を改善しました。"
-	},
-	"Improved temporary fixture cleanup and subprocess error handling on Windows.": {
-		"pt": "Melhoria da limpeza de fixtures temporárias e do tratamento de erros de subprocessos no Windows.",
-		"es": "Mejor limpieza de fixtures temporales y manejo de errores de subprocesos en Windows.",
-		"ja": "Windows の一時フィクスチャの削除とサブプロセスのエラー処理を改善しました。"
-	},
-	"Updated browser-safety test expectations to include the new browser-safe asset and URL utility modules while preserving strict runtime dependency isolation.": {
-		"pt": "Expectativas dos testes browser-safety atualizadas para incluir os novos módulos de assets e utilitários de URL seguros para navegador, mantendo o isolamento estrito das dependências do runtime.",
-		"es": "Expectativas browser-safety actualizadas para incluir nuevos módulos de assets y utilidades URL seguros para navegador, preservando aislamiento estricto de dependencias del runtime.",
-		"ja": "ブラウザーで安全な新しいアセット・URL ユーティリティモジュールを browser-safety テストの期待値に追加し、ランタイム依存関係の厳密な分離を維持しました。"
-	},
 	"Generate translated changelog Markdown files and a static website catalog from the English changelog and per-entry translations; CI rejects missing or stale translations.": {
 		"pt": "Gera os arquivos Markdown traduzidos do changelog e um catálogo estático do website a partir do changelog em inglês e das traduções por entrada; o CI rejeita traduções ausentes ou desatualizadas.",
 		"es": "Genera los archivos Markdown traducidos del historial de cambios y un catálogo estático del sitio web a partir del historial en inglés y las traducciones por entrada; CI rechaza las traducciones ausentes o desactualizadas.",
@@ -303,6 +203,146 @@
 		"pt": "O MCP está incluído no pacote principal. Use `npx @triooo/named-routes mcp` em vez de instalar outro pacote MCP. Instale as dependências opcionais se o suporte MCP tiver sido omitido.",
 		"es": "MCP incluido en el paquete principal. Use `npx @triooo/named-routes mcp` en lugar de instalar otro paquete MCP. Instale las dependencias opcionales si omitió el soporte MCP.",
 		"ja": "MCP はメインパッケージに含まれます。別の MCP パッケージではなく `npx @triooo/named-routes mcp` を使用してください。インストール時に MCP サポートを省略した場合はオプション依存関係をインストールしてください。"
+	},
+	"Split route helper and public asset documentation into dedicated multilingual pages, with focused examples for each existing API and independent CDN configuration.": {
+		"pt": "Documentação de helpers de rotas e assets públicos dividida em páginas multilíngues específicas, com exemplos focados em cada API existente e configuração independente de CDN.",
+		"es": "Documentación de helpers de rutas y assets públicos dividida en páginas multilingües específicas, con ejemplos por API y configuración CDN independiente.",
+		"ja": "ルートヘルパーと公開アセットのドキュメントを個別の多言語ページに分割し、既存 API ごとの例と独立した CDN 設定を提供します。"
+	},
+	"`@triooo/named-routes/astro`: native integration inheriting the final Astro `base` independently of the Vite asset base.": {
+		"pt": "`@triooo/named-routes/astro`: integração nativa que herda o `base` final do Astro independentemente da base de assets do Vite.",
+		"es": "`@triooo/named-routes/astro`: integración nativa que hereda el `base` final de Astro independientemente de la base de assets Vite.",
+		"ja": "`@triooo/named-routes/astro`：Vite のアセットベースとは独立して Astro の最終 `base` を継承するネイティブ連携。"
+	},
+	"`namedRoutes({ routerBase })` accepts a router prefix or getter for SvelteKit, Vue Router, React Router/Remix and TanStack Router; `inheritViteBase` opts in when Vite's base is also the navigation base.": {
+		"pt": "`namedRoutes({ routerBase })` aceita um prefixo ou getter para SvelteKit, Vue Router, React Router/Remix e TanStack Router; `inheritViteBase` permite usar a base do Vite quando também for a de navegação.",
+		"es": "`namedRoutes({ routerBase })` acepta prefijo o getter para SvelteKit, Vue Router, React Router/Remix y TanStack Router; `inheritViteBase` permite usar la base Vite si también es la de navegación.",
+		"ja": "`namedRoutes({ routerBase })` は SvelteKit、Vue Router、React Router/Remix、TanStack Router のルータープレフィックスまたは getter を受け取ります。Vite のベースがナビゲーションベースでもある場合は `inheritViteBase` で有効化します。"
+	},
+	"`route.localize(url, locale?, options?)` resolves translated aliases across configured languages, even without a locale prefix, preserves decoded route parameters and the original query/fragment, supports custom locale prefixes, base paths and configured domains, and returns `null` for ambiguous or unlocalized routes. Existing `route.match()` semantics remain unchanged.": {
+		"pt": "`route.localize(url, locale?, options?)` resolve aliases traduzidos entre idiomas mesmo sem prefixo de locale, preserva parâmetros decodificados e query/fragmento originais, suporta prefixos personalizados, bases e domínios configurados e retorna `null` para rotas ambíguas ou não localizadas. `route.match()` mantém a semântica anterior.",
+		"es": "`route.localize(url, locale?, options?)` resuelve alias traducidos entre idiomas incluso sin prefijo de locale, conserva parámetros decodificados y query/fragmento originales, admite prefijos personalizados, bases y dominios configurados, y devuelve `null` para rutas ambiguas o no localizadas. `route.match()` conserva su semántica.",
+		"ja": "`route.localize(url, locale?, options?)` はロケールプレフィックスがなくても設定言語の翻訳済み別名を解決し、デコード済みパラメーターと元のクエリ・フラグメントを保持します。カスタムプレフィックス、ベースパス、設定ドメインに対応し、曖昧または非ローカライズルートは `null` を返します。既存の `route.match()` の意味は不変です。"
+	},
+	"`--base-path` for standalone generation, watch, check, list and doctor; framework integrations cache their last successful effective public base under `.named-routes/` so CLI regeneration does not discard it.": {
+		"pt": "`--base-path` para geração independente, watch, check, list e doctor; integrações armazenam a última base pública efetiva bem-sucedida em `.named-routes/` para que a regeneração pela CLI não a descarte.",
+		"es": "`--base-path` para generación independiente, watch, check, list y doctor; integraciones guardan la última base pública efectiva correcta en `.named-routes/` para que la CLI no la descarte al regenerar.",
+		"ja": "単独の generate、watch、check、list、doctor に `--base-path` を追加しました。フレームワーク連携は最後に成功した有効な公開ベースを `.named-routes/` にキャッシュし、CLI 再生成で失われないようにします。"
+	},
+	"Added opt-in public asset discovery, strict generated asset path types, asset.has(), asset.paths() and asset.info().": {
+		"pt": "Descoberta opcional de assets públicos, tipos estritos de caminhos gerados, asset.has(), asset.paths() e asset.info().",
+		"es": "Descubrimiento opcional de assets públicos, tipos estrictos de rutas generadas, asset.has(), asset.paths() y asset.info().",
+		"ja": "オプトインの公開アセット検出、厳密な生成アセットパス型、asset.has()、asset.paths()、asset.info() を追加しました。"
+	},
+	"Added asset content hashing and cache-busting URLs with asset(path, { version: true }); watched asset changes regenerate manifests.": {
+		"pt": "Hash de conteúdo de assets e URLs para invalidação de cache com asset(path, { version: true }); alterações observadas de assets regeneram os manifestos.",
+		"es": "Hash de contenido de assets y URL de invalidación de caché con asset(path, { version: true }); los cambios observados regeneran manifiestos.",
+		"ja": "アセット内容のハッシュ化と asset(path, { version: true }) によるキャッシュ無効化 URL を追加しました。監視対象の変更でマニフェストを再生成します。"
+	},
+	"Added route.withQuery() for query patches, repeated values and optional named schema validation.": {
+		"pt": "route.withQuery() para alterações de query, valores repetidos e validação opcional por schema nomeado.",
+		"es": "route.withQuery() para cambios de query, valores repetidos y validación opcional por schema nombrado.",
+		"ja": "クエリの変更、複数値、オプションの名前付きスキーマ検証向けに route.withQuery() を追加しました。"
+	},
+	"Added route.canonical(), route.alternates() and isolated route.withDefaults() contexts for SEO, SSR and multi-tenant URLs.": {
+		"pt": "route.canonical(), route.alternates() e contextos isolados route.withDefaults() para SEO, SSR e URLs multi-tenant.",
+		"es": "route.canonical(), route.alternates() y contextos aislados route.withDefaults() para SEO, SSR y URL multi-tenant.",
+		"ja": "SEO、SSR、マルチテナント URL 向けに route.canonical()、route.alternates()、分離された route.withDefaults() コンテキストを追加しました。"
+	},
+	"Added read-only CLI audit with route and asset diagnostics, JSON output and strict CI mode.": {
+		"pt": "Comando CLI audit somente leitura com diagnóstico de rotas e assets, saída JSON e modo estrito para CI.",
+		"es": "CLI audit de solo lectura con diagnóstico de rutas y assets, salida JSON y modo estricto para CI.",
+		"ja": "ルートとアセットの診断、JSON 出力、CI 用 strict モードを備えた読み取り専用 CLI audit を追加しました。"
+	},
+	"Added multilingual advanced helper documentation, a real-runtime URL helpers playground, unit/type/generator tests and production asset-version E2E checks.": {
+		"pt": "Documentação multilíngue de helpers avançados, playground de URLs com runtime real, testes unitários/de tipos/do gerador e verificações E2E de versionamento de assets em produção.",
+		"es": "Documentación multilingüe de helpers avanzados, playground URL con runtime real, pruebas unitarias/de tipos/del generador y comprobaciones E2E de versiones de assets en producción.",
+		"ja": "高度なヘルパーの多言語ドキュメント、実ランタイムの URL プレイグラウンド、単体・型・ジェネレーターテスト、実運用ビルドのアセットバージョン E2E 検証を追加しました。"
+	},
+	"Added `asset()` / `route.asset()` and independent `defaults.assetBase` for public paths and CDN URLs; exported asset types and customizable generated asset exports. Added public-file browser checks in all nine example apps, regression tests for route/localize/match/parseQuery, and multilingual asset guides.": {
+		"pt": "`asset()` / `route.asset()` e `defaults.assetBase` independente para caminhos públicos e CDN; tipos de assets exportados e exports gerados personalizáveis. Verificações de arquivos públicos no navegador nos nove exemplos, regressões para route/localize/match/parseQuery e guias multilíngues de assets.",
+		"es": "`asset()` / `route.asset()` y `defaults.assetBase` independiente para rutas públicas y CDN; tipos de assets exportados y exports generados personalizables. Comprobaciones de archivos públicos en navegador en nueve ejemplos, regresiones route/localize/match/parseQuery y guías multilingües de assets.",
+		"ja": "公開パス・CDN URL 用の `asset()` / `route.asset()` と独立した `defaults.assetBase`、アセット型のエクスポートと生成エクスポート名のカスタマイズを追加しました。9 サンプルすべての公開ファイルのブラウザー検証、route/localize/match/parseQuery の回帰テスト、多言語アセットガイドを追加しました。"
+	},
+	"Nuxt now inherits `app.baseURL`; Next.js keeps the existing automatic `basePath` behavior and synchronizes the CLI snapshot when the base changes or is removed.": {
+		"pt": "Nuxt herda `app.baseURL`; Next.js mantém a inclusão automática de `basePath` existente e sincroniza o snapshot da CLI quando a base muda ou é removida.",
+		"es": "Nuxt hereda `app.baseURL`; Next.js mantiene el comportamiento automático de `basePath` y sincroniza el snapshot CLI cuando la base cambia o se elimina.",
+		"ja": "Nuxt は `app.baseURL` を継承するようになりました。Next.js は従来の自動 `basePath` 動作を維持し、ベースの変更・削除時に CLI スナップショットを同期します。"
+	},
+	"Vite ignores atomic generated-module and base snapshot writes, avoiding redundant watcher runs. Canonical route names remain independent of deployment prefixes; framework links do not get a double prefix.": {
+		"pt": "Vite ignora escritas atômicas do módulo e snapshots de base, evitando execuções redundantes do watcher. Nomes canônicos independem dos prefixos de deploy; links dos frameworks não recebem prefixo duplicado.",
+		"es": "Vite ignora escrituras atómicas del módulo y snapshots de base, evitando ejecuciones redundantes del watcher. Los nombres canónicos no dependen del prefijo de despliegue; los enlaces no reciben doble prefijo.",
+		"ja": "Vite は生成モジュールとベーススナップショットのアトミック書き込みを無視し、不要な監視処理を防ぎます。canonical ルート名はデプロイプレフィックスから独立し、リンクに二重プレフィックスを付けません。"
+	},
+	"Builds validate the CLI shebang and executable mode; package smoke tests now exercise npm executable resolution with and without a local installation. Standalone CLI documentation uses `npx @triooo/named-routes` to avoid the unrelated unscoped package.": {
+		"pt": "Builds validam shebang e permissão executável da CLI; testes do pacote exercitam a resolução npm com e sem instalação local. A documentação usa `npx @triooo/named-routes` para evitar o pacote sem escopo não relacionado.",
+		"es": "Builds validan shebang y permisos ejecutables CLI; pruebas del paquete ejercitan resolución npm con y sin instalación local. La documentación usa `npx @triooo/named-routes` para evitar el paquete sin ámbito no relacionado.",
+		"ja": "ビルドで CLI の shebang と実行権限を確認し、パッケージスモークテストでローカルインストールの有無両方の npm 実行ファイル解決を検証します。CLI ドキュメントでは無関係な非スコープパッケージを避けるため `npx @triooo/named-routes` を使用します。"
+	},
+	"Regression tests cover framework integration hooks, base overrides and translated path resolution, including ambiguity, query/fragment preservation and dynamic segments.": {
+		"pt": "Testes de regressão cobrem hooks dos frameworks, overrides de base e resolução de caminhos traduzidos, incluindo ambiguidade, preservação de query/fragmento e segmentos dinâmicos.",
+		"es": "Regresiones cubren hooks de integración, overrides de base y resolución de rutas traducidas, con ambigüedad, preservación de query/fragmento y segmentos dinámicos.",
+		"ja": "フレームワーク連携フック、ベースの上書き、翻訳パスの解決（曖昧性、クエリ・フラグメント保持、動的セグメントを含む）の回帰テストを追加しました。"
+	},
+	"Prevent concurrent route tree reads during TanStack Router generation by waiting for framework artifact updates.": {
+		"pt": "Prevenção de leituras simultâneas da árvore de rotas durante a geração do TanStack Router, aguardando a atualização dos artefatos do framework.",
+		"es": "Evita lecturas simultáneas del árbol de rutas durante la generación TanStack Router esperando actualizaciones del artefacto del framework.",
+		"ja": "フレームワーク生成物の更新を待つことで TanStack Router の生成中にルートツリーを同時読み取りするのを防ぎます。"
+	},
+	"Ignore TanStack temporary generator files in the Vite watcher, reducing unnecessary regenerations and filesystem contention on Windows.": {
+		"pt": "O watcher do Vite ignora arquivos temporários do gerador TanStack, reduzindo regenerações desnecessárias e contenção de filesystem no Windows.",
+		"es": "El watcher Vite ignora archivos temporales del generador TanStack, reduciendo regeneraciones y contención del sistema de archivos en Windows.",
+		"ja": "Vite ウォッチャーは TanStack の一時生成ファイルを無視し、不要な再生成と Windows のファイルシステム競合を減らします。"
+	},
+	"Improved static asset E2E verification across all supported frameworks, including image decoding, intrinsic dimensions, HTTP status, MIME type and SVG content.": {
+		"pt": "Verificação E2E de assets estáticos aprimorada em todos os frameworks suportados, incluindo decodificação de imagem, dimensões intrínsecas, status HTTP, tipo MIME e conteúdo SVG.",
+		"es": "Mejor comprobación E2E de assets estáticos en todos los frameworks compatibles: decodificación, dimensiones intrínsecas, estado HTTP, tipo MIME y contenido SVG.",
+		"ja": "全対応フレームワークの静的アセット E2E 検証を改善しました。画像デコード、固有寸法、HTTP ステータス、MIME タイプ、SVG 内容を確認します。"
+	},
+	"Fixed static file response handling in the E2E test server with explicit Content-Length headers, HEAD request support and improved streaming error handling.": {
+		"pt": "Correção das respostas de arquivos estáticos no servidor de testes E2E com cabeçalhos Content-Length explícitos, suporte a HEAD e melhor tratamento de erros de streaming.",
+		"es": "Corrección de respuestas estáticas en servidor E2E con encabezados Content-Length explícitos, soporte HEAD y mejor tratamiento de errores de streaming.",
+		"ja": "E2E テストサーバーの静的ファイル応答を修正しました。明示的な Content-Length ヘッダー、HEAD リクエスト対応、ストリーミングエラー処理の改善を含みます。"
+	},
+	"Fixed TypeScript control-flow narrowing when validating route defaults, asset manifests, i18n configuration and query schema extensions.": {
+		"pt": "Correção do narrowing por fluxo de controle TypeScript ao validar defaults de rotas, manifestos de assets, configuração i18n e extensões de schemas de query.",
+		"es": "Corrección del narrowing por flujo de control TypeScript al validar defaults de rutas, manifiestos de assets, configuración i18n y extensiones de schemas de query.",
+		"ja": "ルート既定値、アセットマニフェスト、i18n 設定、クエリスキーマ拡張の検証時の TypeScript 制御フロー型絞り込みを修正しました。"
+	},
+	"Preserved strongly typed options in canonical(), alternates(), withQuery() and withDefaults() without removing runtime validation.": {
+		"pt": "Opções fortemente tipadas preservadas em canonical(), alternates(), withQuery() e withDefaults(), sem remover validação em runtime.",
+		"es": "Opciones fuertemente tipadas conservadas en canonical(), alternates(), withQuery() y withDefaults() sin quitar validación en runtime.",
+		"ja": "canonical()、alternates()、withQuery()、withDefaults() の強い型付けをランタイム検証を削除せずに維持します。"
+	},
+	"Fixed Biome suppression placement in URL query validation.": {
+		"pt": "Correção da posição da supressão Biome na validação de query de URL.",
+		"es": "Corrección de ubicación de supresión Biome en validación de query URL.",
+		"ja": "URL クエリ検証の Biome 抑制コメントの位置を修正しました。"
+	},
+	"Fixed TypeScript compiler resolution in asset manifest tests using the package manifest instead of a restricted package subpath.": {
+		"pt": "Correção da resolução do compilador TypeScript nos testes de manifestos de assets, usando o manifesto do pacote em vez de um subpath restrito.",
+		"es": "Corrección de resolución del compilador TypeScript en pruebas de manifiestos de assets mediante manifiesto del paquete en vez de subruta restringida.",
+		"ja": "アセットマニフェストテストで制限付きパッケージサブパスではなくパッケージマニフェストを使い、TypeScript コンパイラーの解決を修正しました。"
+	},
+	"Improved generated TypeScript and JavaScript asset typecheck diagnostics.": {
+		"pt": "Melhoria dos diagnósticos de typecheck de assets gerados em TypeScript e JavaScript.",
+		"es": "Mejores diagnósticos de typecheck de assets generados TypeScript y JavaScript.",
+		"ja": "生成 TypeScript・JavaScript アセットの型チェック診断を改善しました。"
+	},
+	"Improved temporary fixture cleanup and subprocess error handling on Windows.": {
+		"pt": "Melhoria da limpeza de fixtures temporárias e do tratamento de erros de subprocessos no Windows.",
+		"es": "Mejor limpieza de fixtures temporales y manejo de errores de subprocesos en Windows.",
+		"ja": "Windows の一時フィクスチャの削除とサブプロセスのエラー処理を改善しました。"
+	},
+	"Updated browser-safety test expectations to include the new browser-safe asset and URL utility modules while preserving strict runtime dependency isolation.": {
+		"pt": "Expectativas dos testes browser-safety atualizadas para incluir os novos módulos de assets e utilitários de URL seguros para navegador, mantendo o isolamento estrito das dependências do runtime.",
+		"es": "Expectativas browser-safety actualizadas para incluir nuevos módulos de assets y utilidades URL seguros para navegador, preservando aislamiento estricto de dependencias del runtime.",
+		"ja": "ブラウザーで安全な新しいアセット・URL ユーティリティモジュールを browser-safety テストの期待値に追加し、ランタイム依存関係の厳密な分離を維持しました。"
+	},
+	"Updated multilingual framework guides and website code samples for native Astro integration, deployment base paths, CLI overrides and localized URLs.": {
+		"pt": "Guias de frameworks e exemplos do site atualizados para integração nativa Astro, bases de deploy, overrides CLI e URLs localizadas.",
+		"es": "Guías por framework y ejemplos web actualizados para integración nativa Astro, bases de despliegue, overrides CLI y URL localizadas.",
+		"ja": "フレームワークガイドとサイトのコード例を、Astro ネイティブ連携、デプロイベース、CLI 上書き、ローカライズ URL に対応させました。"
 	},
 	"Breaking changes only where they pay off, each with a migration: run `npx named-routes doctor --v2` to see what applies, and `npx named-routes migrate --to 2 --write` to pin the 1.x behavior where the generated module would change. It also contains the fixes planned for 1.1.1, which was not released separately.": {
 		"pt": "Mudanças incompatíveis apenas onde compensam, cada uma com migração: execute `npx named-routes doctor --v2` para identificar o que se aplica e `npx named-routes migrate --to 2 --write` para fixar o comportamento 1.x quando o módulo gerado mudaria. Inclui também as correções previstas para 1.1.1, não lançada separadamente.",
