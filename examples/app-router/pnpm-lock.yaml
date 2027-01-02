@@ -354,7 +354,7 @@ packages:
 
   '@triooo/named-routes@file:../..':
     resolution: {directory: ../.., type: directory}
-    engines: {node: '>=22.12'}
+    engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
   '@types/node@26.6.12':
@@ -489,6 +489,10 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@typescript/typescript6@6.0.2':
+    resolution: {integrity: sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==}
+    hasBin: true
+
   baseline-browser-mapping@2.11.35:
     resolution: {integrity: sha512-GNk8KX52CHqeNKGk8+7tZnQab/2k1t/BgrUHPKNdijzpEhF1saPQZHVKb6m5loSAxB39gyrTYw34Qf9CQ3u1qQ==}
     engines: {node: '>=6.0.0'}
@@ -585,6 +589,11 @@ packages:
 
   tslib@2.9.1:
     resolution: {integrity: sha512-a4Ux9VKuIMHsOS7ENbEq6hK2ZGYIT27Rtl0E4eD9KqwxhKiQeMZE/9xb3IdYwWaSOyIBQLExhQgXDTYoiCxnWA==}
+
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -819,7 +828,7 @@ snapshots:
       '@babel/parser': 8.1.9
     optionalDependencies:
       '@modelcontextprotocol/server': 2.6.0
-      named-routes-mcp-typescript: typescript@7.1.2
+      named-routes-mcp-typescript: '@typescript/typescript6@6.0.2'
       zod: 4.6.7
 
   '@types/node@26.6.12':
@@ -891,6 +900,11 @@ snapshots:
     optional: true
 
   '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript6@6.0.2':
+    dependencies:
+      '@typescript/old': typescript@6.0.3
     optional: true
 
   baseline-browser-mapping@2.11.35: {}
@@ -996,6 +1010,9 @@ snapshots:
       react: 19.3.1
 
   tslib@2.9.1:
+    optional: true
+
+  typescript@6.0.3:
     optional: true
 
   typescript@7.1.2:
