@@ -12,12 +12,21 @@ if (RELEASE_TAG !== `named-routes-v${pkg.version}`)
 
 // The website and the GitHub release notes read this section.
 const changelog = (await read("CHANGELOG.md")).replace(/\r\n/g, "\n");
-const escaped = pkg.version.replace(/[.+]/g, "\\$&");
-const section = new RegExp(
-	`^## ${escaped} - \\d{4}-\\d{2}-\\d{2}\\n([\\s\\S]*?)(?=^## |(?![\\s\\S]))`,
-	"m",
-).exec(changelog);
-const notes = section?.[1].trim();
+const lines = changelog.split("\n");
+const prefix = `## ${pkg.version} - `;
+const start = lines.findIndex(
+	(line) =>
+		line.startsWith(prefix) &&
+		/^\d{4}-\d{2}-\d{2}$/.test(line.slice(prefix.length)),
+);
+const end = lines.findIndex((line, i) => i > start && line.startsWith("## "));
+const notes =
+	start < 0
+		? ""
+		: lines
+				.slice(start + 1, end < 0 ? undefined : end)
+				.join("\n")
+				.trim();
 if (!notes)
 	throw new Error(
 		`CHANGELOG.md needs a non-empty "## ${pkg.version} - YYYY-MM-DD" section`,
