@@ -132,26 +132,26 @@
 		"lockfiles:fix": "python scripts/check-lockfiles.py --fix"
 	},
 	"devDependencies": {
-		"@arethetypeswrong/cli": "0.18.5",
-		"@biomejs/biome": "2.6.9",
-		"@types/node": "^26.6.6",
-		"playwright": "1.65.1",
+		"@arethetypeswrong/cli": "0.18.6",
+		"@biomejs/biome": "2.6.12",
+		"@types/node": "^26.6.12",
+		"playwright": "1.66.1",
 		"publint": "0.3.25",
-		"typescript": "^7.0.2",
-		"valibot": "^1.5.0",
-		"@modelcontextprotocol/client": "^2.3.0"
+		"typescript": "^7.1.2",
+		"valibot": "^1.6.0",
+		"@modelcontextprotocol/client": "^2.6.0"
 	},
 	"publishConfig": {
 		"access": "public",
 		"registry": "https://registry.npmjs.org/"
 	},
-	"packageManager": "pnpm@12.18.0",
+	"packageManager": "pnpm@12.31.0",
 	"dependencies": {
-		"@babel/parser": "^7.26.0"
+		"@babel/parser": "^8.1.9"
 	},
 	"optionalDependencies": {
-		"@modelcontextprotocol/server": "^2.3.0",
-		"named-routes-mcp-typescript": "npm:typescript@^5.9.3",
+		"@modelcontextprotocol/server": "^2.6.0",
+		"named-routes-mcp-typescript": "npm:typescript@^7.1.2",
 		"zod": "^4.6.7"
 	}
 }
