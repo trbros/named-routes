@@ -494,7 +494,7 @@ packages:
 
   '@triooo/named-routes@file:../..':
     resolution: {directory: ../.., type: directory}
-    engines: {node: '>=22.12'}
+    engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
   '@types/react-dom@19.3.0':
@@ -630,6 +630,10 @@ packages:
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [win32]
+
+  '@typescript/typescript6@6.0.2':
+    resolution: {integrity: sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==}
+    hasBin: true
 
   babel-dead-code-elimination@1.0.12:
     resolution: {integrity: sha512-GERT7L2TiYcYDtYk1IpD+ASAYXjKbLTDPhBtYj7X1NuRMDTMtAx9kyBenub1Ev41lo91OHCKdmP+egTDmfQ7Ig==}
@@ -928,6 +932,11 @@ packages:
   tinyglobby@0.2.17:
     resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
     engines: {node: '>=12.0.0'}
+
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -1270,7 +1279,7 @@ snapshots:
       '@babel/parser': 8.1.9
     optionalDependencies:
       '@modelcontextprotocol/server': 2.6.0
-      named-routes-mcp-typescript: typescript@7.1.2
+      named-routes-mcp-typescript: '@typescript/typescript6@6.0.2'
       zod: 4.6.7
 
   '@types/react-dom@19.3.0(@types/react@19.3.4)':
@@ -1342,6 +1351,11 @@ snapshots:
     optional: true
 
   '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript6@6.0.2':
+    dependencies:
+      '@typescript/old': typescript@6.0.3
     optional: true
 
   babel-dead-code-elimination@1.0.12:
@@ -1563,6 +1577,9 @@ snapshots:
     dependencies:
       fdir: 6.5.0(picomatch@4.0.7)
       picomatch: 4.0.7
+
+  typescript@6.0.3:
+    optional: true
 
   typescript@7.1.2:
     optionalDependencies:

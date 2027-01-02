@@ -387,7 +387,7 @@ packages:
 
   '@triooo/named-routes@file:../..':
     resolution: {directory: ../.., type: directory}
-    engines: {node: '>=22.12'}
+    engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
   '@types/estree@1.0.11':
@@ -518,6 +518,10 @@ packages:
     engines: {node: '>=16.20.0'}
     cpu: [x64]
     os: [win32]
+
+  '@typescript/typescript6@6.0.2':
+    resolution: {integrity: sha512-mbCddXd+jm7hfx7w2YU64/Av4/NqqeG3GoRZgxPcgoTxYjhrcfJRw9ULch71SS4G+Q3bOXFhRvPqjguN0Hyp5w==}
+    hasBin: true
 
   acorn@8.19.2:
     resolution: {integrity: sha512-UlXz1bm+5jr58+6wbIbp2doUeFW8j+aQzLQjdP5o3jymYJ4GzQcYgqEKrMXG+4GSaQ3UB6pF6TmtxQwLmLq6gA==}
@@ -701,6 +705,11 @@ packages:
   totalist@3.0.1:
     resolution: {integrity: sha512-sf4i37nQ2LBx4m3wB74y+ubopq6W/dIzXg0FDGjsYnZHVa1Da8FH853wlL2gtUhg+xJXjfk3kUZS3BRoQeoQBQ==}
     engines: {node: '>=6'}
+
+  typescript@6.0.3:
+    resolution: {integrity: sha512-y2TvuxSZPDyQakkFRPZHKFm+KKVqIisdg9/CZwm9ftvKXLP8NRWj38/ODjNbr43SsoXqNuAisEf1GdCxqWcdBw==}
+    engines: {node: '>=14.17'}
+    hasBin: true
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -909,7 +918,7 @@ snapshots:
       '@babel/parser': 8.1.9
     optionalDependencies:
       '@modelcontextprotocol/server': 2.6.0
-      named-routes-mcp-typescript: typescript@7.1.2
+      named-routes-mcp-typescript: '@typescript/typescript6@6.0.2'
       zod: 4.6.7
 
   '@types/estree@1.0.11': {}
@@ -975,6 +984,11 @@ snapshots:
     optional: true
 
   '@typescript/typescript-win32-x64@7.1.2':
+    optional: true
+
+  '@typescript/typescript6@6.0.2':
+    dependencies:
+      '@typescript/old': typescript@6.0.3
     optional: true
 
   acorn@8.19.2: {}
@@ -1133,6 +1147,9 @@ snapshots:
       picomatch: 4.0.7
 
   totalist@3.0.1: {}
+
+  typescript@6.0.3:
+    optional: true
 
   typescript@7.1.2:
     optionalDependencies:
