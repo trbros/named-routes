@@ -1,0 +1,52 @@
+name: Feature request
+description: Request a new capability in Named Routes.
+title: "[Feature] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        [Search existing issues](https://github.com/trbros/named-routes/issues) and read the [Code of Conduct](https://github.com/trbros/named-routes/blob/main/CODE_OF_CONDUCT.md).
+
+        **This form is public.** Use fictional paths and route parameters. Omit private manifests, internal hosts and credentials. For vulnerabilities, use the [security reporting instructions](https://github.com/trbros/named-routes/blob/main/SECURITY.md).
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Route discovery
+        - URL generation or matching
+        - TypeScript types
+        - CLI or configuration
+        - Framework integration
+        - Localization or base path
+        - MCP server
+        - Website
+        - Other or unsure
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What should you be able to express in a route, URL or generated type?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behaviour
+      description: Describe a concrete example and how you would know the feature works.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or workarounds
+      description: What have you tried? Why is it insufficient?
+  - type: textarea
+    id: impact
+    attributes:
+      label: Compatibility and trade-offs
+      description: Consider existing URLs, types, framework adapters and browser runtimes.
