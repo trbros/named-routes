@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security reporting
+    url: https://github.com/trbros/named-routes/blob/main/SECURITY.md
+    about: Keep vulnerability details private. Follow the project's reporting process.
+  - name: Named Routes help and documentation
+    url: https://github.com/trbros/named-routes/blob/main/docs/en/index.md
+    about: Check setup instructions and usage examples before opening an issue.
+  - name: Contributing to Named Routes
+    url: https://github.com/trbros/named-routes/blob/main/CONTRIBUTING.md
+    about: Find local setup steps, project conventions and test commands.

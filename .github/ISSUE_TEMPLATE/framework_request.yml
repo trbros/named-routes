@@ -1,0 +1,43 @@
+name: Framework or router support
+description: Propose support for a new framework, router or routing convention.
+title: "[Adapter] "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        [Search existing issues](https://github.com/trbros/named-routes/issues) and read the [Code of Conduct](https://github.com/trbros/named-routes/blob/main/CODE_OF_CONDUCT.md).
+
+        **This form is public.** Use fictional paths and route parameters. Omit private manifests, internal hosts and credentials. For vulnerabilities, use the [security reporting instructions](https://github.com/trbros/named-routes/blob/main/SECURITY.md).
+  - type: input
+    id: framework
+    attributes:
+      label: Framework or router and version
+      description: Link the official routing documentation.
+    validations:
+      required: true
+  - type: textarea
+    id: tree
+    attributes:
+      label: Minimal route layout
+      description: Show the files or route definitions for a small example.
+    validations:
+      required: true
+  - type: textarea
+    id: mapping
+    attributes:
+      label: Expected route mapping
+      description: Map files to route names, parameters and URLs. Include a dynamic route.
+    validations:
+      required: true
+  - type: textarea
+    id: integration
+    attributes:
+      label: Build and development workflow
+      description: How does the framework discover routes and handle changes in development?
+  - type: textarea
+    id: limitations
+    attributes:
+      label: Existing workarounds
+      description: What cannot be expressed with current adapters?
